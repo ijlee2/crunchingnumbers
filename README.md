@@ -13,6 +13,7 @@ Unless I noted otherwise, I have written all code. Please cite [my blog](https:/
 
 ### 2026
 
+- [Learning from Barbara Buser](https://crunchingnumbers.live/2026/11/03/learning-from-barbara-buser)
 - [LSP-ember for Sublime Text](https://crunchingnumbers.live/2026/09/14/lsp-ember-for-sublime-text)
 - [Rescue Me: ember-website](https://crunchingnumbers.live/2026/09/08/rescue-me-ember-website)
 - [Migrating a WordPress Blog with Claude Code](https://crunchingnumbers.live/2026/08/07/migrating-a-wordpress-blog-with-claude-code)
