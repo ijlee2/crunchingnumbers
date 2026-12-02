@@ -36,7 +36,7 @@ Unless I noted otherwise, I have written all code. Please cite [my blog](https:/
 ### 2024
 
 - [Moving Mountains](https://crunchingnumbers.live/2024/09/15/moving-mountains)
-- [CSS Modules + Internationalization for Embroider](https://crunchingnumbers.live/2024/09/09/css-modules-internationalization-for-embroider)
+- [CSS Modules + Internationalization for Embroider](https://crunchingnumbers.live/2024/09/09/css-modules-and-internationalization-for-embroider)
 - [Fixing Package Dependencies](https://crunchingnumbers.live/2024/07/19/fixing-package-dependencies)
 
 
